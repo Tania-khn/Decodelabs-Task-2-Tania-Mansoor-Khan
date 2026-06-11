@@ -1,5 +1,7 @@
+# Decodelabs-Task-2-Tania-Mansoor-Khan
+Cybersecurity Cipher App is a tool that encrypts and decrypts messages to secure communication and protect sensitive data from unauthorized access.
 
-# Cybersecurity Cipher App - Learn Cybersecurity with Tania
+## Cybersecurity Cipher App - Learn Cybersecurity with Tania
 
 A modern web application for learning and practicing classical encryption techniques — **Caesar Cipher** and **Vigenere Cipher**. Built with Next.js 16, React 19, Tailwind CSS, and shadcn/ui.
 
@@ -106,6 +108,5 @@ The Vigenere Cipher uses a keyword to apply different shift values to each lette
 
 ## License
 
-This project is for educational purposes. Built as part of the Cyber Security Industrial Training Kit by DecodeLabs.
-# Decodelabs-Task-2-Tania-Mansoor-Khan
-Cybersecurity Cipher App is a tool that encrypts and decrypts messages to secure communication and protect sensitive data from unauthorized access.
+Developed during DecodeLabs internship in the Cybersecurity domain for educational purposes.
+
